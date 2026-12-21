@@ -69,6 +69,12 @@ section{padding:48px 0;}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .fcard h3{color:#C9D4FF;}}
 .fcard p{font-size:14px;color:var(--mut);}
 
+/* exterior band */
+.extsec{padding-top:34px;padding-bottom:10px;}
+.extfig{position:relative;border-radius:22px;overflow:hidden;cursor:zoom-in;box-shadow:0 20px 50px rgba(11,30,134,.16);border:1px solid var(--line);margin:0;background:#fff;}
+.extfig img{width:100%;display:block;}
+.extfig figcaption{position:absolute;bottom:0;right:0;left:0;background:linear-gradient(0deg,rgba(7,20,89,.78),transparent);color:#fff;font-size:13px;font-weight:700;padding:30px 20px 14px;text-align:center;}
+
 /* gallery */
 .gal{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;}
 .gal.small{grid-template-columns:repeat(3,1fr);}
@@ -165,6 +171,13 @@ footer .disc{margin-top:12px;opacity:.75;}
 </header>
 
 <main>
+  <section class="wrap extsec">
+    <figure class="extfig" onclick="zoom('img/exterior.jpg')">
+      <img src="img/exterior.jpg" alt="המחשת חוץ של הבית">
+      <figcaption>המחשת חוץ · הדמיה אדריכלית להמחשה בלבד</figcaption>
+    </figure>
+  </section>
+
   <section class="wrap">
     <div class="shead">
       <div class="eyebrow">למה דווקא כאן</div>
